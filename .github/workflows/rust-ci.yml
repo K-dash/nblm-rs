@@ -62,13 +62,13 @@ jobs:
           restore-keys: ${{ runner.os }}-ci-${{ matrix.target }}-
 
       - name: Install cargo-make
-        uses: taiki-e/install-action@7be9fd86bd1707236395105d6e9329dd1511a7e1 # v2.79.0
+        uses: taiki-e/install-action@17db32337b3715288dea8304bf85edea507ed2df # v2.91.4
         with:
           tool: cargo-make
 
       - name: Install cross
         if: matrix.use-cross == true
-        uses: taiki-e/install-action@7be9fd86bd1707236395105d6e9329dd1511a7e1 # v2.79.0
+        uses: taiki-e/install-action@17db32337b3715288dea8304bf85edea507ed2df # v2.91.4
         with:
           tool: cross
 
